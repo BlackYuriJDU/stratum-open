@@ -326,6 +326,14 @@ def test_each_new_dependency_is_a_low_supply_chain_finding():
     ("md5", "crates", None),
     ("sha-1", "crates", None),
     ("sha3", "crates", None),
+    # Near a known package, but it isn't a comparison target (#251).
+    ("scanpy", "pypi", None),
+    ("oyaml", "pypi", None),
+    ("pyamg", "pypi", None),
+    ("pykml", "pypi", None),
+    ("esdoc", "npm", None),
+    ("colour", "npm", None),
+    ("colog", "npm", None),
     ("numba", "pypi", None),
     ("cattrs", "pypi", None),  # a real package beside attrs
     ("requests", "pypi", None),
